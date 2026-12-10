@@ -20,6 +20,12 @@ class ToolCard(models.Model):
         blank=True,
         help_text="Font Awesome-ikon, t.ex. 'fas fa-comments'"
     )
+    image = models.ImageField(
+        upload_to='smedjan/',
+        blank=True, null=True,
+        verbose_name="Bild (valfri)",
+        help_text="T.ex. skärmdump eller reklambild. Visas överst på kortet; klick öppnar full storlek."
+    )
     status = models.CharField(max_length=20, choices=STATUS_CHOICES, default=STATUS_LIVE)
     progress_percent = models.PositiveSmallIntegerField(
         blank=True, null=True,

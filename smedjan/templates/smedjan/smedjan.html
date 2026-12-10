@@ -45,6 +45,17 @@
   .tool-card::before { left: 10px; }
   .tool-card::after { right: 10px; }
 
+  .tool-card__image {
+    display: block;
+    margin: 0.4rem 0 1.25rem;
+    border-radius: 8px;
+    overflow: hidden;
+    background: rgba(255,255,255,0.04);
+    border: 1px solid var(--panel-border);
+  }
+  .tool-card__image img { display: block; width: 100%; max-height: 420px; object-fit: contain; transition: transform .25s ease; }
+  .tool-card__image:hover img { transform: scale(1.02); }
+
   .tool-card__top { display: flex; align-items: flex-start; justify-content: space-between; gap: 0.75rem; margin-bottom: 0.9rem; }
   .tool-card__icon {
     width: 44px; height: 44px;
@@ -122,6 +133,11 @@
   <div class="tool-grid">
     {% for tool in tools %}
     <div class="tool-card">
+      {% if tool.image %}
+      <a href="{{ tool.image.url }}" class="tool-card__image" target="_blank" rel="noopener" title="{% if is_english %}Open full size{% else %}Öppna i full storlek{% endif %}">
+        <img src="{{ tool.image.url }}" alt="{% if is_english %}{{ tool.title_en }}{% else %}{{ tool.title_sv }}{% endif %}" loading="lazy">
+      </a>
+      {% endif %}
       <div class="tool-card__top">
         <div class="tool-card__icon"><i class="{{ tool.icon|default:'fas fa-cog' }}"></i></div>
         {% if tool.status == 'live' %}

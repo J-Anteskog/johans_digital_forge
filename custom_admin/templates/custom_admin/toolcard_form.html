@@ -10,7 +10,7 @@
         {% if object %}✏️ Redigera verktygskort{% else %}➕ Lägg till nytt verktygskort{% endif %}
       </h1>
 
-      <form method="post" class="bg-white p-4 rounded shadow-sm">
+      <form method="post" enctype="multipart/form-data" class="bg-white p-4 rounded shadow-sm">
         {% csrf_token %}
         {{ form.as_p }}
 

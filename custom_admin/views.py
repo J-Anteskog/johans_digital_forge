@@ -226,7 +226,7 @@ class ToolCardCreateView(CreateView):
     fields = [
         "title_sv", "title_en",
         "description_sv", "description_en",
-        "icon", "status", "progress_percent",
+        "icon", "image", "status", "progress_percent",
         "features_sv", "features_en",
         "link_url", "is_active", "order",
     ]
@@ -240,7 +240,7 @@ class ToolCardUpdateView(UpdateView):
     fields = [
         "title_sv", "title_en",
         "description_sv", "description_en",
-        "icon", "status", "progress_percent",
+        "icon", "image", "status", "progress_percent",
         "features_sv", "features_en",
         "link_url", "is_active", "order",
     ]
