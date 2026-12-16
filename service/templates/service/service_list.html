@@ -562,7 +562,13 @@ function setActiveTab(activeId) {
 }
 
 document.addEventListener('DOMContentLoaded', function () {
-  showAllServices();
+  // Länk som #category-hosting öppnar den fliken direkt (t.ex. från startsidan)
+  const linked = location.hash.match(/^#category-(\w+)$/);
+  if (linked && document.getElementById('category-' + linked[1])) {
+    showCategory(linked[1]);
+  } else {
+    showAllServices();
+  }
 
   // ----- Priskalkylator: totalsumma -----
   const totalOnetimeEl = document.getElementById('calc-total-onetime');

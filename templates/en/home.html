@@ -431,6 +431,40 @@
   .cat-chip i { color: var(--accent); font-size: 1.3rem; margin-bottom: 0.4rem; display: block; }
   .cat-chip span { font-size: 0.75rem; font-weight: 600; color: var(--text-primary); }
 
+  /* ===== Hosting band ===== */
+  .hosting-band {
+    padding: 1.75rem 2.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem 2.5rem;
+  }
+  .hosting-band__text { flex: 1 1 420px; }
+  .hosting-band__title { font-size: 1.6rem; margin-bottom: 0.35rem; }
+  .hosting-band__lead { color: var(--text-muted) !important; margin-bottom: 0.9rem; }
+  .hosting-band__perks {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.25rem;
+  }
+  .hosting-band__perks li { font-size: 0.85rem; font-weight: 600; color: var(--text-primary); }
+  .hosting-band__perks i { color: var(--accent); margin-right: 0.4rem; }
+  .hosting-band__aside {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+  .hosting-band__price { color: var(--accent); font-weight: 700; font-size: 1.35rem; line-height: 1.1; }
+  .hosting-band__price small { display: block; color: var(--text-muted); font-weight: 400; font-size: 0.75rem; margin-top: 0.2rem; }
+  @media (max-width: 575.98px) {
+    .hosting-band { padding: 1.5rem 1.25rem; }
+  }
+
   /* ===== Pricing teaser ===== */
   .pricing-panel {
     padding: 2.5rem;
@@ -627,6 +661,29 @@
         </a>
       </div>
       {% endif %}
+    </div>
+  </div>
+</section>
+
+<!-- Hosting -->
+<section class="pt-5">
+  <div class="container">
+    <div class="panel-card panel-card--rivets hosting-band">
+      <div class="hosting-band__text">
+        <p class="section-eyebrow">Hosting</p>
+        <h2 class="hosting-band__title">We build it — and we keep it running.</h2>
+        <p class="hosting-band__lead">Already have a website? We'll help you move it here.</p>
+        <ul class="hosting-band__perks">
+          <li><i class="fas fa-lock" aria-hidden="true"></i>SSL included</li>
+          <li><i class="fas fa-database" aria-hidden="true"></i>Daily backup</li>
+          <li><i class="fas fa-server" aria-hidden="true"></i>Servers in Stockholm</li>
+          <li><i class="fas fa-headset" aria-hidden="true"></i>Personal support</li>
+        </ul>
+      </div>
+      <div class="hosting-band__aside">
+        <div class="hosting-band__price">From 200 SEK/mo<small>excl. VAT</small></div>
+        <a href="{% url 'service_list_en' %}#category-hosting" class="btn-forge">See hosting</a>
+      </div>
     </div>
   </div>
 </section>
