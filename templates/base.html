@@ -26,17 +26,18 @@
   <meta property="og:title" content="Johan's Digital Forge - {% if request.path|slice:":3" == "/en" %}Web Development & Design{% else %}Webbutveckling & Design{% endif %}">
   <meta property="og:description"
     content="{% if request.path|slice:":3" == "/en" %}Professional websites, e-commerce solutions and web applications. We create digital solutions that drive your business forward.{% else %}Professionella webbplatser, e-handelslösningar och webbapplikationer. Vi skapar digitala lösningar som driver din verksamhet framåt.{% endif %}">
-  <meta property="og:image" content="https://www.johans-digital-forge.se/static/images/preview-image.png">
-  <meta property="og:image:width" content="1024">
-  <meta property="og:image:height" content="1024">
-  <meta property="og:image:type" content="image/png">
+  <meta property="og:image" content="https://www.johans-digital-forge.se/static/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:alt" content="Johan's Digital Forge – webbutveckling, e-handel och webbhotell från Fagersta">
 
   <!-- Twitter -->
   <meta property="twitter:card" content="summary_large_image">
   <meta property="twitter:url" content="https://www.johans-digital-forge.se{{ request.path }}">
   <meta property="twitter:title" content="Johan's Digital Forge - {% if request.path|slice:":3" == "/en" %}Web Development & Design{% else %}Webbutveckling & Design{% endif %}">
   <meta property="twitter:description" content="{% if request.path|slice:":3" == "/en" %}Professional websites, e-commerce solutions and web applications.{% else %}Professionella webbplatser, e-handelslösningar och webbapplikationer.{% endif %}">
-  <meta property="twitter:image" content="https://www.johans-digital-forge.se/static/images/preview-image.png">
+  <meta property="twitter:image" content="https://www.johans-digital-forge.se/static/images/og-image.jpg">
 
   <!-- Structured Data (JSON-LD) -->
   {% block jsonld %}
@@ -48,7 +49,7 @@
     "description": "Professionella webbplatser, e-handelslösningar och webbapplikationer. Vi skapar digitala lösningar som driver din verksamhet framåt.",
     "url": "https://www.johans-digital-forge.se",
     "logo": "https://www.johans-digital-forge.se/static/images/jdf-2.0.png",
-    "image": "https://www.johans-digital-forge.se/static/images/preview-image.png",
+    "image": "https://www.johans-digital-forge.se/static/images/og-image.jpg",
     "email": "info@johans-digital-forge.se",
     "taxID": "851127-7538",
     "address": {
